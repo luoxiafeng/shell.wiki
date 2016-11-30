@@ -64,3 +64,8 @@ fi
 大于，larger，-lg
 等于，equal，-eq
 不等，-ne
+
+10.数组
+shell中的数组，是按照空格来分割的。比如我们当前说的遍历当前路径下的目录，ls ＊ ，这个命令列出来的都是以空格为分割的。
+all_dir=`ls *`
+all_dir=("samba" "venc" "vdec" "camif")
