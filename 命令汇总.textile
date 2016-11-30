@@ -50,3 +50,17 @@ func $var
 
 7.所有参数的个数
 $# 表示所有参数的个数。不包括程序名。
+
+8.字符串比较
+str1="ab"
+if [ "$str1"x = "abc"x ];then
+   echo "equal"
+fi
+
+9.比较大小
+if [ $a -lt 0 ];then
+fi
+小于，little，-lt
+大于，larger，-lg
+等于，equal，-eq
+不等，-ne
